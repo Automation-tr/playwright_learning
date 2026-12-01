@@ -1,1 +1,28 @@
-/.idea/
+# Dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Authentication state — contains real tokens/cookies, NEVER commit these
+.auth/
+auth.json
+
+# Environment variables — contains real credentials, NEVER commit
+.env
+# Keep the example template:
+!.env.example
+
+# IDE
+.idea/
+
+# Generated test artifacts
+error-*.png
+debug-page.html
+.mcp.json
+.playwright-mcp
+
+/download
